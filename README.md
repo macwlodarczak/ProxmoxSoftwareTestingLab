@@ -38,5 +38,6 @@ Hosting an MS SQL Server in a properly configured LXC container allows access to
 ### 💾 Awesome Localstack
 <div>https://github.com/slawekradzyminski/awesome-localstack
   <img width="1440" height="372" alt="Zrzut ekranu 2026-12-3 o 22 48 40" src="https://github.com/user-attachments/assets/86374d29-b484-4d1a-b6c9-119a1fc6b7f0" />
+<img width="1387" height="819" alt="image" src="https://github.com/user-attachments/assets/84bcbc81-f189-4815-a199-e1c8bd2715eb" />
 
 </div>
